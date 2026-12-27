@@ -5,10 +5,7 @@
     <classes>
       <class name="api.tests.UserTest">
         <methods>
-          <include name="testDeleteUser"/>
-          <include name="testUpdateUserByName"/>
-          <include name="testGetUserByName"/>
-          <include name="testPostUser"/>
+          <include name="loginTest"/>
           <include name="setUp"/>
         </methods>
       </class> <!-- api.tests.UserTest -->

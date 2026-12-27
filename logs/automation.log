@@ -1,17 +1,22 @@
-12:13:02.959 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:13:02.966 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-12:13:02.967 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-12:13:03.025 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:13:03.026 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-12:13:03.027 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-12:13:03.058 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:13:03.060 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
-12:13:03.069 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
-12:13:07.412 [main] INFO  api.tests.UserTest - *****Creating user*****
-12:13:08.793 [main] INFO  api.tests.UserTest - *****User is Created*****
-12:13:08.795 [main] INFO  api.tests.UserTest - *****Reading user info*****
-12:13:10.105 [main] INFO  api.tests.UserTest - *****User info is displayed*****
-12:13:10.112 [main] INFO  api.tests.UserTest - *****Updating User*****
-12:13:12.740 [main] INFO  api.tests.UserTest - *****User is updated*****
-12:13:12.742 [main] INFO  api.tests.UserTest - *****Deleting user*****
-12:13:14.165 [main] INFO  api.tests.UserTest - *****User is deleted*****
+15:52:17.039 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:52:17.058 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:52:17.061 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:52:17.063 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:52:17.082 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\AppData\Local\Temp\testng-eclipse--1059305221\testng-customsuite.xml
+
+15:52:17.134 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+15:52:17.571 [main] INFO  api.tests.UserTest - *****Creating user*****
+15:52:22.803 [main] INFO  api.tests.UserTest - *****User is Created*****
+15:52:22.820 [main] INFO  api.tests.UserTest - *****Reading user info*****
+15:52:24.279 [main] INFO  api.tests.UserTest - *****User info is displayed*****
+15:52:24.288 [main] INFO  api.tests.UserTest - *****Updating User*****
+15:52:26.892 [main] INFO  api.tests.UserTest - *****User is updated*****
+15:52:26.900 [main] INFO  api.tests.UserTest - *****Deleting user*****
+15:52:28.178 [main] INFO  api.tests.UserTest - *****User is deleted*****
+15:52:29.707 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@61ca5134: 124 ms
+15:52:29.708 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7204d98f: 1 ms
+15:52:29.742 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@450f0d89: 34 ms
+15:52:29.753 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@363ba634: 11 ms
+15:52:29.772 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3340ff7c: 17 ms
+15:52:29.772 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@42e4431: 0 ms

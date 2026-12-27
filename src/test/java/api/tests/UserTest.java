@@ -83,4 +83,11 @@ public class UserTest {
 		Assert.assertEquals(response.getStatusCode(), 200);
 		logger.info("*****User is deleted*****");
 	}
+	
+	@Test(priority = 5)
+	public void loginTest() {
+		
+		Response response = UserEndPoints2.loginUser(this.payload.getUsername(), this.payload.getPassword());
+		response.then().log().all();
+	}
 }
