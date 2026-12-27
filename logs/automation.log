@@ -1,0 +1,17 @@
+12:13:02.959 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:13:02.966 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:13:02.967 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:13:03.025 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:13:03.026 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:13:03.027 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:13:03.058 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:13:03.060 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:13:03.069 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:13:07.412 [main] INFO  api.tests.UserTest - *****Creating user*****
+12:13:08.793 [main] INFO  api.tests.UserTest - *****User is Created*****
+12:13:08.795 [main] INFO  api.tests.UserTest - *****Reading user info*****
+12:13:10.105 [main] INFO  api.tests.UserTest - *****User info is displayed*****
+12:13:10.112 [main] INFO  api.tests.UserTest - *****Updating User*****
+12:13:12.740 [main] INFO  api.tests.UserTest - *****User is updated*****
+12:13:12.742 [main] INFO  api.tests.UserTest - *****Deleting user*****
+12:13:14.165 [main] INFO  api.tests.UserTest - *****User is deleted*****

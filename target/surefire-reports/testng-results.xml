@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-27T12:12:52 IST" name="Surefire suite" finished-at="2026-12-27T12:13:14 IST" duration-ms="21945">
+    <groups>
+    </groups>
+    <test started-at="2026-12-27T12:12:52 IST" name="Surefire test" finished-at="2026-12-27T12:13:14 IST" duration-ms="21945">
+      <class name="api.tests.UserTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:api.tests.UserTest@1951b871]" started-at="2026-12-27T12:13:07 IST" name="setUp" finished-at="2026-12-27T12:13:07 IST" duration-ms="335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPostUser()[pri:1, instance:api.tests.UserTest@1951b871]" started-at="2026-12-27T12:13:07 IST" name="testPostUser" finished-at="2026-12-27T12:13:08 IST" duration-ms="1386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testGetUserByName()[pri:2, instance:api.tests.UserTest@1951b871]" started-at="2026-12-27T12:13:08 IST" name="testGetUserByName" finished-at="2026-12-27T12:13:10 IST" duration-ms="1311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserByName -->
+        <test-method signature="testUpdateUserByName()[pri:3, instance:api.tests.UserTest@1951b871]" started-at="2026-12-27T12:13:10 IST" name="testUpdateUserByName" finished-at="2026-12-27T12:13:12 IST" duration-ms="2630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUserByName -->
+        <test-method signature="testDeleteUser()[pri:4, instance:api.tests.UserTest@1951b871]" started-at="2026-12-27T12:13:12 IST" name="testDeleteUser" finished-at="2026-12-27T12:13:14 IST" duration-ms="1424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+      </class> <!-- api.tests.UserTest -->
+      <class name="api.tests.DataDrivernTest">
+        <test-method signature="ceateUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivernTest@2e9fda69]" started-at="2026-12-27T12:12:54 IST" name="ceateUser" data-provider="Data" finished-at="2026-12-27T12:13:00 IST" duration-ms="5920" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1010]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testuser1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Jon]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Kom]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[a@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[test@1]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1234567895]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ceateUser -->
+        <test-method signature="ceateUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivernTest@2e9fda69]" started-at="2026-12-27T12:13:00 IST" name="ceateUser" data-provider="Data" finished-at="2026-12-27T12:13:01 IST" duration-ms="1292" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1020]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testuser2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kin]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Jong]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[b@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[test@2]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1234567895]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ceateUser -->
+        <test-method signature="ceateUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivernTest@2e9fda69]" started-at="2026-12-27T12:13:01 IST" name="ceateUser" data-provider="Data" finished-at="2026-12-27T12:13:02 IST" duration-ms="1293" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1030]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testuser3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Smith]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Daren]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[c@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[test@3]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1234567895]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ceateUser -->
+        <test-method signature="deleteUser(java.lang.String)[pri:2, instance:api.tests.DataDrivernTest@2e9fda69]" started-at="2026-12-27T12:13:03 IST" name="deleteUser" data-provider="UserNames" finished-at="2026-12-27T12:13:04 IST" duration-ms="1384" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+        <test-method signature="deleteUser(java.lang.String)[pri:2, instance:api.tests.DataDrivernTest@2e9fda69]" started-at="2026-12-27T12:13:04 IST" name="deleteUser" data-provider="UserNames" finished-at="2026-12-27T12:13:05 IST" duration-ms="1316" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+        <test-method signature="deleteUser(java.lang.String)[pri:2, instance:api.tests.DataDrivernTest@2e9fda69]" started-at="2026-12-27T12:13:05 IST" name="deleteUser" data-provider="UserNames" finished-at="2026-12-27T12:13:07 IST" duration-ms="1268" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+      </class> <!-- api.tests.DataDrivernTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
