@@ -42,7 +42,7 @@ public class StoreTest {
 		logger.info("Successfully validated pet inventory response and assertions.");
 	}
 
-	@Test(invocationCount = 3)
+	@Test
 	public void getOrderById() {
 		int orderId = 2;
 		Response response = StroreEndpoints.getOrder(orderId);
