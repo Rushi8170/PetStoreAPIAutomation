@@ -1,22 +1,13 @@
-15:52:17.039 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-15:52:17.058 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-15:52:17.061 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-15:52:17.063 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-15:52:17.082 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
-  C:\Users\DELL\AppData\Local\Temp\testng-eclipse--1059305221\testng-customsuite.xml
+13:46:39.039 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\AppData\Local\Temp\testng-eclipse--1478794425\testng-customsuite.xml
 
-15:52:17.134 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
-15:52:17.571 [main] INFO  api.tests.UserTest - *****Creating user*****
-15:52:22.803 [main] INFO  api.tests.UserTest - *****User is Created*****
-15:52:22.820 [main] INFO  api.tests.UserTest - *****Reading user info*****
-15:52:24.279 [main] INFO  api.tests.UserTest - *****User info is displayed*****
-15:52:24.288 [main] INFO  api.tests.UserTest - *****Updating User*****
-15:52:26.892 [main] INFO  api.tests.UserTest - *****User is updated*****
-15:52:26.900 [main] INFO  api.tests.UserTest - *****Deleting user*****
-15:52:28.178 [main] INFO  api.tests.UserTest - *****User is deleted*****
-15:52:29.707 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@61ca5134: 124 ms
-15:52:29.708 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7204d98f: 1 ms
-15:52:29.742 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@450f0d89: 34 ms
-15:52:29.753 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@363ba634: 11 ms
-15:52:29.772 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3340ff7c: 17 ms
-15:52:29.772 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@42e4431: 0 ms
+13:46:39.110 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+13:46:43.752 [main] INFO  api.tests.StoreTest - Getting order by ID: 2
+13:46:45.951 [main] INFO  api.tests.StoreTest - Getting order by ID: 2
+13:46:47.323 [main] INFO  api.tests.StoreTest - Getting order by ID: 2
+13:46:47.487 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@42aa1324: 88 ms
+13:46:47.488 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@6164e137: 1 ms
+13:46:47.555 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@36dafa24: 14 ms
+13:46:47.564 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@45dde6ac: 9 ms
+13:46:47.580 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@36b53f08: 15 ms
+13:46:47.580 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@54329480: 0 ms

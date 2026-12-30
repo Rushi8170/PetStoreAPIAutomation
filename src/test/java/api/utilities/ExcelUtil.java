@@ -35,7 +35,31 @@ public final class ExcelUtil {
 		int rowcount=sheet.getLastRowNum();
 		workbook.close();
 		fi.close();
-		return rowcount;		
+		return rowcount;
+		
+//		File file = new File(path);
+//
+//	    System.out.println("Excel Path: " + file.getAbsolutePath());
+//	    System.out.println("File Exists: " + file.exists());
+//	    System.out.println("File Size: " + file.length());
+//
+//	    if (!file.exists() || file.length() == 0) {
+//	        throw new RuntimeException("Excel file missing or empty: " + path);
+//	    }
+//
+//	    try (FileInputStream fis = new FileInputStream(file);
+//	         XSSFWorkbook wb = new XSSFWorkbook(fis)) {
+//
+//	        System.out.println("Workbook loaded successfully");
+//
+//	        XSSFSheet sh = wb.getSheet(sheetName);
+//
+//	        if (sh == null) {
+//	            throw new RuntimeException("Sheet not found: " + sheetName);
+//	        }
+//
+//	        return sh.getLastRowNum();
+//	    }
 	}
 	
 	public int getCellCount(String sheetName,int rownum) throws IOException

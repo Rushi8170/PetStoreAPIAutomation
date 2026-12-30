@@ -3,8 +3,10 @@ package api.tests;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import api.endpoints.StroreEndpoints;
 import api.endpoints.UserEndPoints;
 import api.endpoints.UserEndPoints2;
+import api.payload.Store;
 import api.payload.User;
 import api.utilities.DataProviders;
 import io.restassured.response.Response;
@@ -35,4 +37,5 @@ public class DataDrivernTest {
 		Response response = UserEndPoints2.deleteUser(username);
 		Assert.assertEquals(response.getStatusCode(), 200);
 	}
+	
 }
